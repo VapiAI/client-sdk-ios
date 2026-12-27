@@ -77,7 +77,7 @@ class CallManager: ObservableObject {
             "firstMessage": "Hey there!",
             "voice": [
                 "provider": "11labs",
-                "voiceId": "pNInz6obpgDQGcFmaJgB"
+                "voiceId": "talia"
             ]
         ]
         do {
